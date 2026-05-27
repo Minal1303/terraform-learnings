@@ -1,0 +1,19 @@
+{
+  "name": "iii-caller-worker",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p .",
+    "lint": "tsc --noEmit -p .",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "iii-sdk": "^0.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}
